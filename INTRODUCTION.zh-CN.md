@@ -7,9 +7,9 @@
 
 ## 20 秒看懂帧收藏
 
-[![VtfPlayer 帧收藏演示视频（中文解说，点击播放）](media/vtfplayer-intro-poster.jpg)](media/vtfplayer-intro-zh.mp4)
+[![VtfPlayer 帧收藏演示视频（中文解说，点击播放）](media/vtfplayer-intro-poster-zh.jpg)](media/vtfplayer-intro-zh.mp4)
 
-▶ [播放介绍视频（中文解说，20 秒，2.7 MB）](media/vtfplayer-intro-zh.mp4)
+▶ [播放介绍视频（中文解说，20 秒，2.6 MB）](media/vtfplayer-intro-zh.mp4)
 
 ## 收藏夹 = 视频的标签栏
 

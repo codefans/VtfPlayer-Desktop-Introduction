@@ -7,9 +7,9 @@ Your bookmarks become the contents page of that video — click one and playback
 
 ## Frame bookmarks in 20 seconds
 
-[![VtfPlayer frame-bookmark demo video (English narration, click to play)](media/vtfplayer-intro-poster.jpg)](media/vtfplayer-intro-en.mp4)
+[![VtfPlayer frame-bookmark demo video (English narration, click to play)](media/vtfplayer-intro-poster-en.jpg)](media/vtfplayer-intro-en.mp4)
 
-▶ [Play the intro video (English narration, 20 s, 2.7 MB)](media/vtfplayer-intro-en.mp4)
+▶ [Play the intro video (English narration, 20 s, 2.6 MB)](media/vtfplayer-intro-en.mp4)
 
 ## Bookmarks are a tab bar for your video
 
